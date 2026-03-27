@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PASSWORD CHECKER</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-900 min-h-screen flex items-center justify-center">
+    <div class="bg-gray-800 p-8 rounded-2xl shadow-xl w-96 text-white">
+      <h1 class="text-2xl font-bold text-center mb-6">Password Strength 🔐</h1>
+
+      <!-- Password Input -->
+      <div class="relative mb-4">
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter password"
+          class="w-full p-3 rounded-lg bg-gray-700 focus:outline-none pr-10"
+        />
+
+        <!-- Show/Hide Button -->
+        <button
+          onclick="togglePassword()"
+          class="absolute right-3 top-3 text-sm text-gray-300"
+        >
+          👁
+        </button>
+      </div>
+
+      <!-- Strength Bar -->
+      <div class="w-full bg-gray-600 h-3 rounded-full mb-4">
+        <div
+          id="strengthBar"
+          class="h-3 rounded-full transition-all duration-300 w-0"
+        ></div>
+      </div>
+
+      <button
+        onclick="checkPassword()"
+        class="w-full bg-blue-600 hover:bg-blue-700 py-2 rounded-lg transition"
+      >
+        Check Password
+      </button>
+
+      <p id="result" class="mt-4 text-center font-medium"></p>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
